@@ -1,5 +1,17 @@
 [
   {
+    "original": "images/2026-12-17.02 Uohhhhhhhhh_emoji 50px.png",
+    "optimized": {
+      "webp": "images-optimized/2026-12-17.02 Uohhhhhhhhh_emoji 50px.webp",
+      "jpg": "images-optimized/2026-12-17.02 Uohhhhhhhhh_emoji 50px.jpg"
+    },
+    "thumbnail": {
+      "webp": "images-thumbs/2026-12-17.02 Uohhhhhhhhh_emoji 50px.webp",
+      "jpg": "images-thumbs/2026-12-17.02 Uohhhhhhhhh_emoji 50px.jpg"
+    },
+    "format": "image"
+  },
+  {
     "original": "images/2026-05-05.01.png",
     "optimized": {
       "webp": "images-optimized/2026-05-05.01.webp",
