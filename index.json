@@ -1,5 +1,17 @@
 [
   {
+    "original": "images/2026-12-21.05 7aWL2iEb6y4-HD.jpg",
+    "optimized": {
+      "webp": "images-optimized/2026-12-21.05 7aWL2iEb6y4-HD.webp",
+      "jpg": "images-optimized/2026-12-21.05 7aWL2iEb6y4-HD.jpg"
+    },
+    "thumbnail": {
+      "webp": "images-thumbs/2026-12-21.05 7aWL2iEb6y4-HD.webp",
+      "jpg": "images-thumbs/2026-12-21.05 7aWL2iEb6y4-HD.jpg"
+    },
+    "format": "image"
+  },
+  {
     "original": "images/2026-12-21.04 S-Rank Boukensha de Aru Ore no Musume-tachi wa Juudo no Father-con deshita - Vol.1 Ch.6 - Departure  (1).png",
     "optimized": {
       "webp": "images-optimized/2026-12-21.04 S-Rank Boukensha de Aru Ore no Musume-tachi wa Juudo no Father-con deshita - Vol.1 Ch.6 - Departure  (1).webp",
@@ -8,18 +20,6 @@
     "thumbnail": {
       "webp": "images-thumbs/2026-12-21.04 S-Rank Boukensha de Aru Ore no Musume-tachi wa Juudo no Father-con deshita - Vol.1 Ch.6 - Departure  (1).webp",
       "jpg": "images-thumbs/2026-12-21.04 S-Rank Boukensha de Aru Ore no Musume-tachi wa Juudo no Father-con deshita - Vol.1 Ch.6 - Departure  (1).jpg"
-    },
-    "format": "image"
-  },
-  {
-    "original": "images/2026-12-21.04 7aWL2iEb6y4-HD.jpg",
-    "optimized": {
-      "webp": "images-optimized/2026-12-21.04 7aWL2iEb6y4-HD.webp",
-      "jpg": "images-optimized/2026-12-21.04 7aWL2iEb6y4-HD.jpg"
-    },
-    "thumbnail": {
-      "webp": "images-thumbs/2026-12-21.04 7aWL2iEb6y4-HD.webp",
-      "jpg": "images-thumbs/2026-12-21.04 7aWL2iEb6y4-HD.jpg"
     },
     "format": "image"
   },
