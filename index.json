@@ -1,5 +1,17 @@
 [
   {
+    "original": "images/2026-12-21.06 it's only good when they're blood related.jpg",
+    "optimized": {
+      "webp": "images-optimized/2026-12-21.06 it's only good when they're blood related.webp",
+      "jpg": "images-optimized/2026-12-21.06 it's only good when they're blood related.jpg"
+    },
+    "thumbnail": {
+      "webp": "images-thumbs/2026-12-21.06 it's only good when they're blood related.webp",
+      "jpg": "images-thumbs/2026-12-21.06 it's only good when they're blood related.jpg"
+    },
+    "format": "image"
+  },
+  {
     "original": "images/2026-12-21.05 7aWL2iEb6y4-HD.jpg",
     "optimized": {
       "webp": "images-optimized/2026-12-21.05 7aWL2iEb6y4-HD.webp",
