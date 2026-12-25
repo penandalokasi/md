@@ -1,5 +1,17 @@
 [
   {
+    "original": "images/2026-12-25.02 Screenshot_2026-12-25-21-41-35-543.jpeg",
+    "optimized": {
+      "webp": "images-optimized/2026-12-25.02 Screenshot_2026-12-25-21-41-35-543.webp",
+      "jpg": "images-optimized/2026-12-25.02 Screenshot_2026-12-25-21-41-35-543.jpg"
+    },
+    "thumbnail": {
+      "webp": "images-thumbs/2026-12-25.02 Screenshot_2026-12-25-21-41-35-543.webp",
+      "jpg": "images-thumbs/2026-12-25.02 Screenshot_2026-12-25-21-41-35-543.jpg"
+    },
+    "format": "image"
+  },
+  {
     "original": "images/2026-12-25.01 S-Rank Boukensha de Aru Ore no Musume-tachi wa Juudo no Father-con deshita - Vol.4 Ch.20 - What We Inherit - 15.png",
     "optimized": {
       "webp": "images-optimized/2026-12-25.01 S-Rank Boukensha de Aru Ore no Musume-tachi wa Juudo no Father-con deshita - Vol.4 Ch.20 - What We Inherit - 15.webp",
